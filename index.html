@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Count My Apples</title>
+</head>
+<body>
+
+    <section id="mainContainer">
+        <div class="subContainer">
+            <div class="counter" id="appleCounter">🍎 0</div>
+            <button id="appleBtn">🍎</button>
+            <div id="applesContainer" class="box"></div>
+        </div>
+        <div class="subContainer">
+            <div class="counter" id="craveCounter">🚬 0</div>
+            <button id="craveBtn">🚬</button>
+            <div id="cigCraveContainer" class="box"></div>
+        </div>
+    </section>
+    <!-- <button id="resetBtn"> Reset</button> -->
+
+
+    <!-- Matter.js MUST come first -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+
+    <!-- load main.js, as a module -->
+    <script type="module" src="./js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+#mainContainer {
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    height: 100vh;
+}
+
+.subContainer {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: 100%;
+}
+
+.subContainer button {
+    height: 60px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.box {
+    flex: 1;                 /* fill remaining height */
+    border: 1px solid #ccc;
+}
+.counter {
+    font-size: 18px;
+    margin: 8px 0;
+    font-weight: bold;
+}
